@@ -1,3 +1,9 @@
+# Deprecation Notice
+
+**THIS REPOSITORY HAS BEEN ARCHIVED**
+
+You want to check out [reg-frontend-v2](https://github.com/eurofurence/reg-frontend-v2)
+
 # reg-frontend
 
 ## development
